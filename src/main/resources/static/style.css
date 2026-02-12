@@ -1,0 +1,101 @@
+:root {
+    --bg-color: #121212;
+    --card-bg: #1e1e1e;
+    --text-primary: #ffffff;
+    --accent: #00e676; /* Engineering Green */
+    --op-color: #333333;
+    --btn-hover: #444444;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Segoe UI', monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: var(--text-primary);
+}
+
+.main-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.calculator-card {
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    width: 320px;
+    border: 1px solid #333;
+}
+
+.brand {
+    font-size: 0.7rem;
+    color: #666;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.display-container {
+    background: #000;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: right;
+    border: 1px solid var(--accent);
+}
+
+#display {
+    width: 100%;
+    background: none;
+    border: none;
+    color: var(--accent);
+    font-size: 2rem;
+    text-align: right;
+    outline: none;
+}
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    padding: 20px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 8px;
+    background: #2d2d2d;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn:hover { background: var(--btn-hover); }
+.op { background: var(--op-color); color: var(--accent); }
+.equal { grid-row: span 2; background: var(--accent); color: black; font-weight: bold; }
+.zero { grid-column: span 1; }
+
+/* Responsive History Panel */
+.history-panel {
+    background: var(--card-bg);
+    width: 250px;
+    border-radius: 15px;
+    padding: 15px;
+    border: 1px solid #333;
+    max-height: 450px;
+    overflow-y: auto;
+}
+
+.history-item {
+    font-size: 0.9rem;
+    border-bottom: 1px solid #333;
+    padding: 8px 0;
+    color: #aaa;
+}
